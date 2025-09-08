@@ -1,0 +1,28 @@
+# Java/Spring Boot
+/employee_be/target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+
+# Node/React
+/employee_web/node_modules/
+/employee_web/build/
+/employee_web/.env
+/employee_web/.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# OS generated files
+*.swp
+*.swo
+
+# Others
+.idea/
+*.bak
